@@ -1,0 +1,406 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\allowdisplaybreaks
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\lk}{\operatorname{lk}}
+\newcommand{\tD}{\widetilde{\Delta}}
+
+\title{\textbf{Complete Slice--Ribbon Classification of the 7-Strand Mutant Pretzel Family $P(\{3,-3,5,-5,m,-m\},4)$ via Two-Fold Twisted Alexander Polynomials}}
+\author{CraneBW}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $m \ge 7$ be any odd integer, and consider the $360$ unoriented isotopy classes of $7$-strand Type~2B pretzel knots $K = P(n_0,\dots,n_5,4)$ obtained by permuting $\{3,-3,5,-5,m,-m\}$ before the even parameter $4$. All $360$ mutants share the same double branched cover $\Sigma_2(K)$ and the same Alexander polynomial, rendering all classical and double-cover $3$-manifold obstructions blind. Drawing chords between each opposite-sign pair $\{+A,-A\}$ ($A \in \{3,5,m\}$) on $\{0,\dots,5\}$, we prove that $K$ is topologically slice if and only if the three chords are pairwise non-crossing, in which case $K$ is explicitly ribbon (120 classes, 30 fibered); all remaining 240 classes (6 fibered) are not topologically slice, and hence neither smoothly slice nor ribbon. In particular, both the fibered family $K_m = P(3,-5,m,-3,5,-m,4)$ highlighted by Lecuona and Wand (\emph{Bull.\ LMS}, 2026) and its non-fibered companion $K'''_m = P(3,5,m,-3,-5,-m,4)$ are non-slice for \emph{every} odd $m \ge 7$, including all shared-prime values $15 \mid m$. Our proof works uniformly in the $2$-fold cyclic cover via an exact $2 \times 2$ Schur-complement formula for the reduced twisted Alexander polynomial, strict unit-circle sign-change criteria, and a linking-form rank bound forcing every shared-prime metabolizer annihilator to have dimension at least~$2$ in $\F_q^3$. We also determine the exact $3$-fold branched cover linking form via $\pm 1/2$ surgery on the even-box crossing circle (explaining why $\Sigma_3$ leaves two metabolizers unobstructed), extend the criterion to general $7$-strand Type~2B families $P(\{a,-a,b,-b,M,-M\},2c)$, and supply deterministic characteristic-zero certificates together with a standalone pure Lean~4.36.0 formalization of the algebraic core.
+\end{abstract}
+
+\section{Introduction}
+
+The classification of slice and ribbon pretzel knots has advanced substantially through $4$-dimensional obstructions derived from the double branched cover $\Sigma_2(K)$, such as Donaldson's diagonalization theorem and Heegaard Floer $d$-invariants \cite{GJ,Lecuona15,Bryant,LecuonaWand}. Because Conway mutation—which on pretzel knots corresponds to permuting the twist parameters—preserves $\Sigma_2(K)$ as a $3$-manifold as well as the Alexander polynomial and signature, classifications for four or more strands are necessarily obtained only up to mutation.
+
+In their recent classification of prime non-exceptional fibered ribbon pretzel knots up to mutation, Lecuona and Wand \cite{LecuonaWand} highlighted the $7$-strand Type~2B parameter set $\{3,-3,5,-5,7,-7,4\}$ to illustrate the delicate interplay between fiberedness and sliceness under mutation:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item $K_7^{\mathrm{rib}} = P(3,-3,5,-5,7,-7,4)$ is fibered and ribbon;
+  \item $K'_7 = P(3,5,7,-7,-5,-3,4)$ is ribbon but not fibered;
+  \item $K_7 = P(3,-5,7,-3,5,-7,4)$ is fibered and (as verified for $m=7$ by Dunfield via SnapPy's implementation of Herald--Kirk--Livingston obstructions) not slice;
+  \item $K'''_7 = P(3,5,7,-3,-5,-7,4)$ is neither fibered nor ribbon.
+\end{itemize}
+Lecuona and Wand noted that twisted Alexander polynomials, while effective on individual mutants, ``involve intricate computations which do not play well with infinite families,'' citing Miller's infinite $4$-strand Type~3 family $P(2n,m,-2n\pm 1,-m)$ \cite{Miller17} as the primary precedent.
+
+The purpose of this paper is to completely resolve the topological sliceness, smooth sliceness, and ribbonness of \emph{every} mutant in the infinite $7$-strand family $\{3,-3,5,-5,m,-m,4\}$ for \emph{every} odd $m \ge 7$.
+
+\begin{theorem}[Main Theorem]\label{thm:main}
+Fix an odd integer $m \ge 7$. Let $(n_0,\dots,n_5)$ be any permutation of $\{3,-3,5,-5,m,-m\}$, and let $K = P(n_0,\dots,n_5,4)$ be the standard $7$-strand pretzel knot. Join each opposite-sign pair $\{+A,-A\}$ ($A \in \{3,5,m\}$) by a chord on the ordered vertices $0,1,2,3,4,5$. Then:
+\begin{enumerate}[label=(\roman*),leftmargin=*,itemsep=2pt]
+  \item $K$ bounds a locally flat topologically embedded disk in $B^4$ if and only if the three chords are pairwise non-crossing, in which case $K$ is explicitly ribbon.
+  \item Whenever at least two chords cross, $K$ is not topologically slice (and hence neither smoothly slice nor ribbon).
+\end{enumerate}
+In particular, for \emph{every} odd $m \ge 7$ (including every multiple of $15$), both the fibered knot $K_m = P(3,-5,m,-3,5,-m,4)$ and the non-fibered knot $K'''_m = P(3,5,m,-3,-5,-m,4)$ are not topologically slice.
+\end{theorem}
+
+\begin{corollary}\label{cor:count}
+For each odd $m \ge 7$, the parameter multiset $\{3,-3,5,-5,m,-m,4\}$ yields exactly $360$ distinct unoriented isotopy classes of prime hyperbolic pretzel knots, partitioned by fiberedness and topological sliceness as in Table~\ref{tab:360}.
+\end{corollary}
+
+\begin{table}[ht]
+\centering
+\caption{Complete partition of the $360$ unoriented isotopy classes of $P(\{3,-3,5,-5,m,-m\},4)$ for every odd $m \ge 7$.}
+\label{tab:360}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Chord diagram on $\{0,\dots,5\}$ & Fibered & Non-fibered & Total \\
+\midrule
+Non-crossing (ribbon, topologically \& smoothly slice) & 30 & 90 & 120 \\
+Crossing (not topologically slice) & 6 & 234 & 240 \\
+\midrule
+Total & 36 & 324 & 360 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Observe that the threshold $m \ge 7$ is sharp: for $m=3$ and $m=5$, the knots $K_3 = P(3,-5,3,-3,5,-3,4)$ and $K_5 = P(3,-5,5,-3,5,-5,4)$ contain adjacent opposite pairs that cancel sequentially by ribbon band moves to the unknot $P(4)$, so both are genuinely ribbon and serve as sharp controls for every formula below.
+
+Perhaps surprisingly, the entire proof of Theorem~\ref{thm:main} operates in the \emph{$2$-fold} cyclic cover $X_2(K)$ alone, using odd prime character orders $q \in \{3,5\}$. Even though mutation preserves the closed $3$-manifold $\Sigma_2(K)$, it alters the branch locus inside $\Sigma_2(K)$ and hence the unbranched exterior $X_2(K)$ and its metabelian twisted Alexander polynomials. Three algebraic mechanisms combine to yield a complete proof with no congruence gaps:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item \textbf{Exact $2\times 2$ Schur reduction (Sections~\ref{sec:schur}--\ref{sec:closed}):} Eliminating all internal twist-box arcs compresses the $2$-fold metabelian Fox matrix for any $7$-strand paired pretzel knot $P(n_0,\dots,n_5,2c)$ to a single $2\times 2$ determinant \eqref{eq:schur}--\eqref{eq:closedN}. For a single-pair character supported on $\pm A$, it collapses to the scalar formula \eqref{eq:single}, which depends on the mutation order solely through the signed sum $R(t)$ of boxes lying strictly between $+A$ and $-A$.
+  \item \textbf{Strict unit-circle sign changes (Section~\ref{sec:unit}):} Passing to $t = e^{2i\theta}$ converts both the single-pair formula and multi-pair characters with distinct largest-box midpoints and even support into real-valued rational functions whose signs at $\theta = \pi/2$ and near $\theta = \pi/j$ (or $\theta = \pi/M$) are strictly opposite, obstructing norm factorization even over $\C[t^{\pm 1}]$.
+  \item \textbf{Shared-prime metabolizer rank bound (Section~\ref{sec:shared}):} When $q \in \{3,5\}$ divides two pairs (such as $3 \mid m$, covering all $15 \mid m$, or $5 \mid m$), $H_1(\Sigma_2(K))_{(q)}$ is no longer cyclic; instead the star plumbing matrix gives $H_1(\Sigma_2(K))_{(q)} \cong \Z/q \oplus \Z/q \oplus \Z/q^{2e}$, and self-linking denominator arithmetic forces every metabolizer to be non-cyclic. Thus its character annihilator $W \subset \F_q^3$ has $\dim_{\F_q} W \ge 2$, and elementary projective geometry over $\PP^2(\F_q)$ guarantees a witness character in $W$ for every possible metabolizer.
+\end{enumerate}
+
+Section~\ref{sec:general} proves Corollary~\ref{cor:count} and states the scope for $P(\{a,-a,b,-b,M,-M\},2c)$. In Section~\ref{sec:triple} we independently compute the exact linking form of the $3$-fold branched cover $\Sigma_3(K_m)$ via $\pm 1/2$ surgery on the three lifts of the $+4$-box crossing circle, demonstrating why $\Sigma_3$ leaves two axis metabolizers unobstructed while $\Sigma_2$ closes every case. Section~\ref{sec:verify} summarizes our characteristic-zero certificate suite and standalone pure Lean~4.36.0 formalization.
+
+\section{Topological Preliminaries and Double-Cover Homology}\label{sec:prelim}
+
+Let $X = S^3 \setminus \nu(K)$ denote the exterior of an oriented knot $K \subset S^3$, let $X_p \to X$ be the $p$-fold cyclic cover, and let $B_p = \Sigma_p(K)$ be the $p$-fold cyclic branched cover. For a prime $q \neq p$, let $\zeta_q$ be a primitive $q$-th root of unity and let $\overline{\phantom{a}}$ be the involution on $\Q(\zeta_q)[t^{\pm 1}]$ sending $t \mapsto t^{-1}$ and $\zeta_q \mapsto \zeta_q^{-1}$. We write $f \doteq g$ for equality up to multiplication by a unit $\lambda t^k$ ($\lambda \in \Q(\zeta_q)^\times$, $k \in \Z$). A Laurent polynomial $d(t)$ is a \emph{norm} in $\Q(\zeta_q)[t^{\pm 1}]$ if $d(t) \doteq f(t)\overline{f(t)}$ for some $f \in \Q(\zeta_q)[t^{\pm 1}]$.
+
+\begin{theorem}[Kirk--Livingston \cite{KL99}, Herald--Kirk--Livingston \cite{HKL10}]\label{thm:hkl}
+Let $K$ be a topologically slice knot and let $p,q$ be distinct primes with $q \neq 2$. Then there exists a deck-invariant metabolizer $A = A^\perp \subset H_1(B_p;\Z)$ for the nonsingular linking form $\lk\colon H_1(B_p) \times H_1(B_p) \to \Q/\Z$ such that for every character $\chi\colon H_1(B_p;\Z) \to \Z/q$ vanishing on $A$, the twisted Alexander polynomial $\Delta_1(X_p,\chi) \in \Q(\zeta_q)[t^{\pm 1}]$ satisfies
+\[
+  \Delta_1(X_p,\chi) \doteq (1-t)^e f(t)\overline{f(t)}, \qquad e = \mathbf{1}_{\chi \neq 0}.
+\]
+\end{theorem}
+
+As explicitly noted in the remark following Theorem~5.1 of \cite{HKL10} (and applied there at $p=2, q \in \{3,5\}$), the hypothesis $p \neq 2$ is unnecessary; only the character prime $q$ must be odd so that the odd-degree extension descent of \cite[Lemma~6.4]{KL99} applies. (The printed statement of Corollary~5.3 in \cite{HKL10} contains a typographical slip writing $p \neq 2$ in place of $q \neq 2$; we apply Theorem~5.1 and Lemma~5.2 of \cite{HKL10} directly.)
+
+By Shapiro's lemma \cite[Theorem~4.1]{HKL10}, for any nontrivial $\chi\colon H_1(B_p) \to \Z/q$ induced by a dihedral/metabelian representation $\pi_1(X) \to \mathrm{GL}_p(\Q(\zeta_q)[t^{\pm 1}])$ sending each oriented meridian to a $p\times p$ cyclic shift matrix (with corner entry $t$) times a diagonal matrix of $q$-th roots of unity, the $p$-th power of every meridian matrix is $tI$, so $\det(I - M) \doteq 1 - t$ and $H_0$ has order $1$. Hence for any deficiency-one presentation of $\pi_1(X)$, the \emph{reduced} twisted Alexander polynomial $\tD(t) := \Delta_1(X_p,\chi)/(1-t)$ is given up to units by deleting one column of the substituted Fox matrix, taking the determinant, and dividing by $(1-t)^2$.
+
+Now let $K = P(n_0,\dots,n_5,2c)$ be a $7$-strand Type~2B pretzel knot whose six odd parameters come in three opposite pairs $\{+a,-a,+b,-b,+M,-M\}$ ($a,b,M \ge 3$ odd) and whose even parameter is $2c \neq 0$.
+
+\begin{lemma}[Star plumbing homology and Fox colorings]\label{lem:plumbing}
+Let $Q$ be the $8\times 8$ integral plumbing matrix of $B_2 = \Sigma_2(K)$ with central diagonal entry $0$, seven leg diagonal entries $n_0,\dots,n_5,2c$, and off-diagonal entries $1$ between the center and each leg. Then:
+\begin{enumerate}[label=(\roman*),leftmargin=*,itemsep=2pt]
+  \item $|\det Q| = (abM)^2$, the Euler number is $e = -1/(2c)$, and the linking form on $H_1(B_2) \cong \Z^8 / Q\Z^8$ is $\pm Q^{-1} \pmod{\Z}$.
+  \item For any odd prime $q \nmid 2c$ dividing exactly $s > 0$ of the odd parameters $n_0,\dots,n_5$, the $\F_q$-kernel $\ker(Q \bmod q)$ has dimension $s - 1$, consisting of vectors with zero central coordinate, zero coordinates on legs with $q \nmid n_i$, and sum zero on the $s$ active legs.
+  \item If $s = 2$ (so $q$ divides a unique pair $\pm A$), then the $q$-primary summand $H_1(B_2)_{(q)}$ is cyclic of order $q^{2 v_q(A)}$, and every invariant metabolizer $A_q \subset H_1(B_2)_{(q)}$ has zero image in $H_1(B_2;\F_q)$.
+  \item Characters $\chi\colon H_1(B_2) \to \F_q$ correspond bijectively to normalized $\F_q$-Fox colorings of the standard diagram with top bridge colors $x_0,\dots,x_6 \in \F_q$ ($x_0 = 0$) whose jumps $d_i := x_{i+1} - x_i$ (indices mod~$7$) satisfy $n_i d_i \equiv 0 \pmod q$ for $i=0,\dots,5$, $2c\, d_6 \equiv 0 \pmod q$, and $\sum_{i=0}^6 d_i = 0$ (so in particular $x_6 = x_0 = 0$ whenever $q \nmid 2c$).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Taking the Schur complement of the seven leg diagonals in $Q$ gives the central entry $0 - \sum_{i=0}^5 1/n_i - 1/(2c) = -1/(2c)$ because opposite pairs cancel; thus $|\det Q| = |-1/(2c)| \cdot |2c|\, a^2 b^2 M^2 = (abM)^2$. Reducing $Q w \equiv 0 \pmod q$ gives $n_i w_i + w_c \equiv 0 \pmod q$ for each leg and $\sum_{i=0}^6 w_i \equiv 0 \pmod q$. Any active leg $q \mid n_i$ forces $w_c \equiv 0 \pmod q$, which in turn forces $w_j \equiv 0 \pmod q$ on every leg with $q \nmid n_j$ (including $2c$), leaving the single equation $\sum_{q \mid n_i} w_i \equiv 0 \pmod q$ of rank $1$ on $s$ variables. When $s=2$, $\dim_{\F_q}(G/qG) = 1$ implies $G = H_1(B_2)_{(q)} \cong \Z/q^{2v_q(A)}$; its unique subgroup of order $q^{v_q(A)}$ is $q^{v_q(A)}G \subset qG$, which vanishes mod~$q$ (also \cite[Lemma~5.2]{HKL10}). Finally, since the deck involution acts as $-1$ on $H_1(B_2)$, characters $H_1(B_2) \to \F_q$ correspond to dihedral representations $\pi_1(X) \to \Z/2 \ltimes \F_q$, i.e., Fox colorings with $x_0 = 0$: across twist box $n_i$ with top colors $(x_i,x_{i+1})$, the bottom colors shift relative to the top by $n_i(x_i - x_{i+1})$, so bottom bridge compatibility equates all seven shifts; since at least one leg satisfies $q \mid n_i$, the common shift vanishes, giving $n_i d_i \equiv 0 \pmod q$ and $x_6 = x_0$.
+\end{proof}
+
+\section{From Twist-Box Presentation to a \texorpdfstring{$2 \times 2$}{2x2} Schur Determinant}\label{sec:schur}
+
+Label the seven top bridges of $K = P(n_0,\dots,n_5,2c)$ cyclically by $l_0,\dots,l_6$ (indices mod~$7$), oriented as downward meridians so that the $i$-th twist box enters with $(l_i, l_{i+1}^{-1})$ and exits at the bottom bridges $(b_i, b_{i+1}^{-1}) = B^{n_i}(l_i, l_{i+1}^{-1})$, where $B(L,R) = (LRL^{-1}, L)$ is the positive half-twist Artin move (and $B^{-1}$ is the negative half-twist). Eliminating the seven bottom bridges yields seven splicing relations for $l_0,\dots,l_6$. Since the box product $U_i = l_i l_{i+1}^{-1}$ is preserved by $B$, multiplying the seven box-product identities around the cycle shows that any one splicing relation is redundant, giving a deficiency-one presentation of $\pi_1(X)$.
+
+Set $t = u^2$, $z = \zeta_q$, and $E_x = \begin{psmallmatrix} 0 & z^x \\ z^{-x} & 0 \end{psmallmatrix}$ ($x \in \F_q$), so $E_x^2 = I$. Conjugating the standard HKL representation by $\mathrm{diag}(1,u)$ sends every positive meridian of color $x$ to $u E_x$. With signs $s_i = (-1)^i$ ($i=0,\dots,5$), the downward top matrices of odd box $i$ are $L = u^{s_i} E_{x_i}$ and $R = u^{s_i} E_{x_{i+1}}$ (parallel strands), while the even box $i=6$ has $L = u E_0$ and $R = L^{-1}$ (antiparallel strands, using $x_6 = x_0 = 0$). By $n_i(x_i - x_{i+1}) \equiv 0 \pmod q$, the bottom matrices of every box return identically to their top matrices.
+
+Using the Fox derivation $\delta(gh) = \delta g + g\,\delta h$ over the rational function field $\Q(z,u)$, introduce position variables $X_g := (I - g)^{-1}\delta g = X_{g^{-1}}$ and box differences $D_i := X_{i+1} - X_i$. Because a common translation preserves every difference, the bottom-left and bottom-right shifts $A_i D_i$ and $B_i D_i$ relative to the top positions are computed by setting $X_i = 0$. Invariance of $U = LR$ gives
+\[
+  H_i A_i = H_{i+1} B_i =: J_i, \qquad H_i := l_i^{-1} - I,
+\]
+so the seven splicing equations take the uniform form $J_i D_i = J_{i-1} D_{i-1}$.
+
+\begin{proposition}[Single-box transfer matrix and Schur reduction]\label{prop:schur}
+For any odd box $n = 2k+1$ ($k \in \Z$) with top colors $(x,y)$, midpoint $h = (x+y)/2 \in \F_q$, and $C = z^{(x-y)/2} + z^{-(x-y)/2}$, the matrix $J_i$ satisfies
+\begin{equation}\label{eq:Jinv}
+  J_i^{-1} = \bigl[(I-R)^{-1} + (I-L)^{-1} - I\bigr](I + U^k L)^{-1}
+  = \frac{s_i}{2} D_{xy} + D_{xy}\,\frac{(1 + u^{2n_i})I - 2 u^{n_i} E_h}{2(1 - u^{2n_i})},
+\end{equation}
+where $D_{xy} = ((1+u^2)I + u(E_x+E_y))/(1-u^2) = ((1+u^2)I + u C E_h)/(1-u^2)$, and
+\begin{equation}\label{eq:detJ}
+  \det J_i = (1 - t^{s_i n_i})\,\frac{(1-t)^2}{(1 - t z^{x-y})(1 - t z^{y-x})}.
+\end{equation}
+For the even box $n_6 = 2c$, we have $J_6 = J_e = c(2I - (u + u^{-1})E_0)$. Consequently, for every nontrivial character $\chi\colon H_1(B_2) \to \F_q$,
+\begin{equation}\label{eq:schur}
+  \tD(t) \doteq \frac{\prod_{i=0}^6 \det J_i}{(1-t)^8}\,\det L_*, \qquad L_* := \sum_{i=0}^6 J_i^{-1}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Since $B^2(L,R) = (U L U^{-1}, U R U^{-1})$ with $U = LR$, $B^{2k}$ conjugates both strands by $U^k$ and $B^{2k+1}$ applies one more $B$. Setting $S_k = (I - U^k)(I - U)^{-1}$ (so $\delta U^k = S_k \delta U$ for all $k \in \Z$) and $X_i = 0$ gives $\delta U = L(I-R)D_i$, whence
+\[
+  J_i = L^{-1}\bigl[(I-L)S_k + U^k\bigr] L(I-R).
+\]
+Bottom-left closure gives $U^{k+1} = L U^k L$. Multiplying the bracket on the right by $I - U$ yields $(I-L)(I-U^k) + U^k - L U^k L = (I + L U^k)(I - L)$ (formalized in \texttt{Pretzel.foxFactor}). Inverting and substituting $L^{-1}(I - U) = (L^{-1} - I) + (I - R)$ gives the first equality in \eqref{eq:Jinv}. Using $E_x + E_y = C E_h$ and $U^k L = u^{s_i n_i} E_h$, algebraic simplification produces the second equality of \eqref{eq:Jinv} and the determinant \eqref{eq:detJ}. For the even box, $U = LR = I$ implies $\delta U^c = c\,\delta U$, yielding $J_e = c(I-L)(I-L^{-1}) = c(2I - (u+u^{-1})E_0)$.
+
+Delete bridge $l_0$ and splicing relation $0$. Converting the remaining splicing rows from $\delta l_i$ to $X_i$ multiplies the column basis by $\prod_{i=1}^6 \det(I - l_i)^{-1}$ while row conversions to $J_i D_i - J_{i-1} D_{i-1}$ contribute only Laurent monomial units. Setting $X_0 = 0$ enforces $\sum_{i=0}^6 D_i = 0$ via a unimodular difference transform. Augmenting by an auxiliary $2$-vector $Y$ with equations $J_i D_i - Y = 0$ ($i=0,\dots,6$) and $\sum_{i=0}^6 D_i = 0$, taking the Schur complement along the block-diagonal $(J_0,\dots,J_6)$ gives $(\prod_{i=0}^6 \det J_i)\det(\sum_{i=0}^6 J_i^{-1})$, whereas eliminating $Y$ and $D_0$ recovers the deleted-row minor up to sign. Combining the six column factors $\det(I - l_i) \doteq 1 - t$ with Wada's deleted-column factor $1-t$ and the reduction factor $1-t$ yields $(1-t)^8$ in the denominator of \eqref{eq:schur}.
+\end{proof}
+
+\section{Closed Characteristic-Zero and Single-Pair Formulas}\label{sec:closed}
+
+In the sum $L_* = \sum_{i=0}^6 J_i^{-1}$, the first term $\frac{s_i}{2} D_{xy}$ of \eqref{eq:Jinv} telescopes to zero across the six odd boxes because $\sum_{i=0}^5 s_i = 0$ and $\sum_{i=0}^5 s_i(E_{x_i} + E_{x_{i+1}}) = E_{x_0} - E_{x_6} = 0$. The second term reverses sign under $n_i \mapsto -n_i$. Writing $M_x = \begin{psmallmatrix} 0 & z^x \\ t z^{-x} & 0 \end{psmallmatrix}$ (conjugate to $u E_x$), $P(t) = \prod_{A \in \{a,b,M\}}(1 - t^A)$, $s = \sgn(n_i)$, and $A = |n_i|$, scaling $L_*$ by $2c(1-t)^2 P(t)$ removes all fractional powers of $t$ and denominators:
+\begin{equation}\label{eq:closedN}
+\begin{split}
+  N(t) := {} & -2 P(t)\bigl[2t I + (t+1) M_0\bigr] \\
+             & + \sum_{i=0}^5 s c (1-t)\frac{P(t)}{1-t^A}\bigl[(1+t)I + M_{x_i} + M_{x_{i+1}}\bigr]\bigl[(1+t^A)I - 2t^{(A-1)/2} M_{h_i}\bigr],
+\end{split}
+\end{equation}
+yielding the polynomial formula directly in $\Q(z)[t]$:
+\begin{equation}\label{eq:closedDelta}
+  \tD(t) \doteq \frac{(1-t)^2 \det N(t)}{4 \prod_{i=0}^5 (1 - t z^{x_i - x_{i+1}})(1 - t z^{x_{i+1} - x_i})}.
+\end{equation}
+Mutation order enters \eqref{eq:closedN} through the bridge colors $(x_i,x_{i+1})$ and midpoints $h_i$, which control the matrix directions $M_{h_i}$ of the six summands.
+
+\begin{theorem}[Single-pair closed formula]\label{thm:single}
+Suppose $q \mid A$ for an odd length $A \in \{a,b,M\}$, and let $\chi$ be the single-pair character assigning bridge color $1 \in \F_q$ strictly between $+A$ and $-A$ and color $0$ elsewhere. Put $h_0 = 2 - z - z^{-1}$,
+\[
+  G(t) = \frac{P(t)}{(1-t)^2(1-tz)(1-tz^{-1})}, \qquad
+  R_j(t) = \frac{(1 - t^{(j-1)/2})(1 - t^{(j+1)/2})}{(1-t)(1-t^j)} \quad (j > 0\text{ odd}),
+\]
+and let $R(t) = \sum_{n_i \text{ between } \pm A} \sgn(n_i)\, R_{|n_i|}(t)$ be the signed sum over all odd boxes lying strictly between $+A$ and $-A$. Then
+\begin{equation}\label{eq:single}
+  \tD(t) \doteq G(t)^2 \Bigl(1 + c h_0 (1+t) R(t) + c^2 h_0 (1-t)^2 R(t)^2\Bigr).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+At the two active boxes $+A$ and $-A$, the unordered bridge-color pairs are both $\{0,1\}$, so $C$ and $h$ coincide while the signs are opposite; hence their second terms in \eqref{eq:Jinv} cancel identically. Every passive box outside the arc between $+A$ and $-A$ has $x=y=0$, and its scalar part cancels with its opposite-length partner if paired outside, while any passive box with $x=y \in \{0,1\}$ contributes a scalar term that cancels across each opposite pair $\pm B$ plus $\sgn(n_i)\, u R_{|n_i|}(t) E_x$: indeed, for $x=y$ we have $D_{xx} = ((1+u^2)I + 2u E_x)/(1-u^2)$, and extracting the coefficient of $E_x$ in $D_{xx}((1+u^{2n})I - 2u^n E_x)/(2(1-u^{2n}))$ gives $\sgn(n)\, u R_{|n|}(t)$. Collecting all pairs yields $L_* = J_e^{-1} + u R(t)(E_1 - E_0)$. Now $\det L_* = \det(J_e^{-1})\det(I + u R J_e(E_1 - E_0))$; using $\tr(J_e(E_1-E_0)) = c(u + u^{-1}) h_0$ and $\det(E_1 - E_0) = -h_0$ (formalized in \texttt{Pretzel.singleUpdate}) together with $\det J_e = -c^2 t^{-1}(1-t)^2$ converts \eqref{eq:schur} into \eqref{eq:single}.
+\end{proof}
+
+Formula \eqref{eq:single} exposes how the twisted Alexander polynomial detects mutation order:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item If no other chord crosses the $A$-chord, then every box strictly between $+A$ and $-A$ appears with its opposite partner, so $R(t) \equiv 0$ and $\tD(t) \doteq G(t)^2$ is a norm (since $\overline{G(t)} = -t^{4-a-b-M} G(t)$, so $t^{a+b+M-4} G(t)^2 = G(t)\overline{G(t)}$).
+  \item For $K_m = P(3,-5,m,-3,5,-m,4)$ with active pair $\pm 3$, we have $R(t) = R_m(t) - R_5(t)$ (which vanishes identically at the ribbon control $m=5$!); for the companion $K'''_m = P(3,5,m,-3,-5,-m,4)$, we have $R(t) = R_m(t) + R_5(t)$.
+\end{itemize}
+More generally, for any non-crossing matching on $\{0,\dots,5\}$ and any character jumping by $+d,-d$ on the two endpoints of each matched pair ($n d \equiv 0 \pmod q$), opposite endpoints of every pair have reversed bridge colors, so all odd terms in $L_*$ cancel pairwise and $\tD(t)$ is the exact square of the reciprocal polynomial $P(t)(1-t)^2 / \prod_{\text{pairs}}(1-tz^d)(1-tz^{-d})$.
+
+\section{Unit-Circle Sign-Change Obstructions}\label{sec:unit}
+
+Fix the standard embedding $z = e^{2\pi i/q} \in \C$, under which the algebraic involution $\overline{\phantom{a}}$ coincides with complex conjugation on the unit circle $|t| = 1$.
+
+\begin{lemma}[Sign constancy of norms on $S^1$]\label{lem:sign}
+Suppose $F(t) \in \Q(\zeta_q)[t^{\pm 1}]$ is a norm in $\Q(\zeta_q)[t^{\pm 1}]$, and let $Q_{\mathrm{norm}}(t) \in \R(t)$ be a nonzero rational function that is positive on an open arc of $S^1$ (for instance $t^{-d} G(t)^2$ for a reciprocal real polynomial $G$ of degree $d$). If $H(t) := F(t)/Q_{\mathrm{norm}}(t)$ is real-valued on $S^1$, then $H(t)$ cannot take both strictly positive and strictly negative values at regular points of $S^1$.
+\end{lemma}
+
+\begin{proof}
+Write $F(t) = \lambda t^k f(t)\overline{f(t)}$. On any open arc of $S^1$ where $f, Q_{\mathrm{norm}}$ are finite and nonzero, $H(t) = \lambda t^k |f(t)|^2 / Q_{\mathrm{norm}}(t) \in \R$ forces $\lambda t^k \in \R$ for infinitely many $t \in S^1$, hence $k=0$ and $\lambda \in \R^\times$. Thus $H(t) = \lambda |f(t)|^2 / Q_{\mathrm{norm}}(t)$ has the constant sign of $\lambda$ at every regular nonzero point of $S^1$ (formalized in \texttt{Pretzel.signObstruction}).
+\end{proof}
+
+\begin{proposition}[Single-pair non-norm criterion]\label{prop:single-obs}
+Assume $a,b,M \ge 3$ are pairwise distinct odd lengths and $q \nmid 2c$ is an odd prime dividing $A \in \{a,b,M\}$. If the $A$-chord crosses at least one other chord, then the single-pair polynomial \eqref{eq:single} is not a norm in $\C[t^{\pm 1}]$ (and hence not in $\Q(\zeta_q)[t^{\pm 1}]$).
+\end{proposition}
+
+\begin{proof}
+Set $u = e^{i\theta}$ ($t = u^2 = e^{2i\theta}$). Using $1 - e^{i\alpha} = -2i e^{i\alpha/2}\sin(\alpha/2)$ and the product-to-sum identity gives
+\[
+  g_j(\theta) := u R_j(u^2) = \frac{\cos\theta - \cos(j\theta)}{2\sin\theta \sin(j\theta)} \in \R.
+\]
+Setting $S(\theta) = u R(u^2) = \sum_{n_i\text{ between }\pm A} \sgn(n_i)\, g_{|n_i|}(\theta)$, the factor inside braces in \eqref{eq:single} evaluates on $S^1$ to the real-valued rational function
+\begin{equation}\label{eq:single-circle}
+  H_1(\theta) := 1 + 2 c h_0 \cos\theta\, S(\theta) - 4 c^2 h_0 \sin^2\theta\, S(\theta)^2,
+\end{equation}
+where $h_0 = |1-z|^2 = 4\sin^2(\pi/q) > 0$. At $\theta = \pi/2$, every odd $j$ satisfies $\cos(\pi/2) = \cos(j\pi/2) = 0$ and $\sin(j\pi/2) = \pm 1$, so $g_j(\pi/2) = 0$ and $H_1(\pi/2) = 1 > 0$. On the other hand, non-crossing pairs between $+A$ and $-A$ cancel in $S(\theta)$, leaving only the lengths of chords crossing the $A$-chord. Let $j \ge 3$ be the strictly \emph{largest} crossing length, and set $\theta_0 = \pi/j \in (0,\pi/2)$. Every other crossing length $j' < j$ satisfies $0 < j'\theta_0 < \pi$, so $\sin(j'\theta_0) > 0$ has no pole at $\theta_0$, whereas $g_j(\theta)$ has a simple pole at $\theta_0$ with numerator $\cos(\pi/j) - \cos\pi = \cos(\pi/j) + 1 > 0$. Because $4c^2 h_0 \sin^2(\pi/j) > 0$, the quadratic term $-4c^2 h_0 \sin^2\theta\, S(\theta)^2 \to -\infty$ dominates in a punctured neighborhood of $\theta_0$, giving $H_1(\theta) < 0$. Lemma~\ref{lem:sign} concludes the proof.
+\end{proof}
+
+\begin{proposition}[Multi-pair non-norm criterion]\label{prop:multi-obs}
+Let $M > \max(a,b,q)$ be strictly the largest of the three odd lengths, with $q \mid M$ and $q \nmid 2c$. Let $\chi\colon H_1(B_2) \to \F_q$ be any nontrivial character with jump vector $(d_0,\dots,d_5)$, and let $h_+, h_- \in \F_q$ be the midpoints of the $+M$ and $-M$ boxes. If $h_+ \neq h_-$ and the number of nonzero jumps $|\{i \in \{0,\dots,5\} : d_i \neq 0\}|$ is even, then $\tD(t)$ in \eqref{eq:schur} is not a norm in $\C[t^{\pm 1}]$.
+\end{proposition}
+
+\begin{proof}
+Divide \eqref{eq:schur} by the positive-on-$S^1$ real reciprocal norm $[t^{-(a+b+M-4)/2} P(t)/(1-t)^4]^2$ and use $\det J_e = c^2(4 - y^2)$ with $y = u + u^{-1} = 2\cos\theta$. On $S^1$, the remaining quotient is the real-valued rational function
+\begin{equation}\label{eq:multi-circle}
+  H_2(\theta) := c^2(4 - y^2)\,\det L_*(\theta)\, \prod_{i=0}^5 \frac{(1-t)^2}{(1 - t z^{d_i})(1 - t z^{-d_i})}.
+\end{equation}
+On $S^1$, $D_{xy}(\theta) = \frac{i(2\cos\theta\, I + C_i E_{h_i})}{2\sin\theta}$ and the second factor of \eqref{eq:Jinv} is $\frac{i(\cos(n_i\theta) I - E_{h_i})}{2\sin(n_i\theta)}$, so each summand of $L_*(\theta)$ is Hermitian and $\det L_*(\theta) \in \R$.
+
+First evaluate at $\theta = \pi/2$ ($u = i$, $t = -1$). We have $J_e^{-1} = \frac{1}{2c} I$ and each odd term simplifies to $\frac{1}{4}(-1)^{(n_i-1)/2} C_i I$, giving
+\[
+  L_*(\pi/2) = \left(\frac{1}{2c} + \frac{1}{4}\sum_{i=0}^5 (-1)^{(n_i-1)/2} C_i\right) I.
+\]
+Multiplying the scalar by $4c$ yields $2 + c \sum_{i=0}^5 (-1)^{(n_i-1)/2} C_i \in \Z[z]$. Modulo the prime ideal $(1-z)$ of $\Z[z]$ (residue field $\F_q$), each $C_i = z^{d_i/2} + z^{-d_i/2} \equiv 2$, while for each opposite odd pair $\pm A$ we have $(-1)^{(A-1)/2} + (-1)^{(-A-1)/2} = 0$. Hence the sum vanishes mod $(1-z)$, leaving $2 \not\equiv 0 \pmod q$ (as $q$ is odd). Thus the real scalar is nonzero, so $\det L_*(\pi/2) > 0$. Moreover, each jump factor in \eqref{eq:multi-circle} equals
+\[
+  \frac{2\cos(2\theta) - 2}{2\cos(2\theta) - 2\cos(2\pi d_i/q)},
+\]
+which at $2\theta = \pi$ is strictly positive (since $q$ is odd implies $\cos(2\pi d_i/q) \neq -1$). As $c^2(4-y^2) = 4c^2 > 0$, we obtain $H_2(\pi/2) > 0$.
+
+Now let $\theta_0 = \pi/M$. Since $M > \max(a,b)$, only the two boxes $+M$ and $-M$ have poles at $\theta_0$. Expanding \eqref{eq:Jinv} near $\theta_0$ and using $E_h(I+E_h) = I+E_h$ gives
+\[
+  \lim_{\theta \to \theta_0} (\theta - \theta_0) L_*(\theta)
+  = -\alpha (I + E_{h_+}) + \beta (I + E_{h_-}), \qquad
+  \alpha = \frac{2\cos\theta_0 + C_+}{4M\sin\theta_0},\quad
+  \beta = \frac{2\cos\theta_0 + C_-}{4M\sin\theta_0}.
+\]
+Because $q$ is odd, $C_\pm \ge -2\cos(\pi/q)$, while $M > q$ gives $\cos\theta_0 > \cos(\pi/q)$, so $\alpha, \beta > 0$. Writing $I + E_h = v_h v_h^*$ with $v_h = (z^h, 1)^T$, the determinant of $-\alpha v_{h_+} v_{h_+}^* + \beta v_{h_-} v_{h_-}^*$ equals $-\alpha\beta |z^{h_+} - z^{h_-}|^2 < 0$ whenever $h_+ \neq h_-$ (formalized in \texttt{Pretzel.residueDifference}). Therefore $\det L_*(\theta) < 0$ in a punctured neighborhood of $\theta_0$. Finally, at $\theta_0 = \pi/M$, $M > q$ ensures $2\theta_0 = 2\pi/M < 2\pi/q \le 2\pi \min(d_i, q-d_i)/q$ for every $d_i \neq 0$, so $\cos(2\theta_0) > \cos(2\pi d_i/q)$; hence each nonzero jump contributes a strictly negative factor in \eqref{eq:multi-circle} while each zero jump contributes $1$. Because the number of nonzero jumps is even, the product is strictly positive, so $H_2(\theta) < 0$ near $\theta_0$. Lemma~\ref{lem:sign} finishes the proof.
+\end{proof}
+
+\section{Shared Primes, Metabolizer Rank, and Proof of Theorem~\ref{thm:main}}\label{sec:shared}
+
+It remains to treat the case where $q$ divides \emph{two} opposite pairs (such as $3 \mid m$ or $5 \mid m$).
+
+\begin{theorem}[Shared-prime obstruction]\label{thm:shared}
+Let $K = P(n_0,\dots,n_5,2c)$ have pairwise distinct odd lengths $\{a,b,M\}$ with $M > \max(a,b,q)$ and at least two crossing chords. Suppose an odd prime $q \nmid 2c$ divides exactly two lengths $B$ and $M$, with $v_q(B) = 1$ and $v_q(M) = e \ge 1$. Then:
+\begin{enumerate}[label=(\roman*),leftmargin=*,itemsep=2pt]
+  \item $G := H_1(B_2)_{(q)} \cong \Z/q \oplus \Z/q \oplus \Z/q^{2e}$.
+  \item For every metabolizer $A_q = A_q^\perp \subset G$, the annihilator $W := \{\chi \in \mathrm{Hom}(G,\F_q) : \chi(A_q) = 0\}$ has $\dim_{\F_q} W \ge 2$.
+  \item Every $2$-dimensional subspace $W \subset \mathrm{Hom}(G,\F_q) \cong \F_q^3$ contains a nontrivial character $\chi$ satisfying either Proposition~\ref{prop:single-obs} or Proposition~\ref{prop:multi-obs}. Consequently, $K$ is not topologically slice.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) By Lemma~\ref{lem:plumbing}, $|G| = q^{2+2e}$ and $\dim_{\F_q}(G/qG) = 4 - 1 = 3$, so $G$ has exactly three cyclic summands. Identify $\ker(Q \bmod q) \xrightarrow{\sim} G[q]$ by $w \mapsto [Q\widetilde{w}/q \bmod Q\Z^8]$ for any integer lift $\widetilde{w} \in \Z^8$; this map is well-defined, injective (as $\det Q \neq 0$), and hence an isomorphism by cardinality. Under the identification $(k/q \bmod \Z) \mapsto (k \bmod q) \in \F_q$, the linking form restricted to $G[q]$ is
+\[
+  \lk\!\left(\frac{Q\widetilde{w}}{q}, \frac{Q\widetilde{w}'}{q}\right)
+  \equiv \pm \frac{\widetilde{w}^T Q \widetilde{w}'}{q^2} \pmod{\Z}.
+\]
+Because $w_c \equiv 0$, $w_j \equiv 0$ on inactive legs, and $\sum_{i \in \mathrm{act}} w_i \equiv 0 \pmod q$, all cross and inactive terms vanish mod~$q^2$, reducing $\widetilde{w}^T Q \widetilde{w}' / q \pmod q$ on the sum-zero hyperplane $W_0 = \{w_1+w_2+w_3+w_4 = 0\} \subset \F_q^4$ to the restriction of $\pm\mathrm{diag}(b',-b',m',-m')$, where $b' = B/q \not\equiv 0$ and $m' = M/q \pmod q$. If $e = 1$, $D = \mathrm{diag}(b',-b',m',-m')$ is nonsingular on $\F_q^4$ and the $D$-orthogonal complement of $W_0 = (1,1,1,1)^\perp$ is spanned by $(1/b',-1/b',1/m',-1/m') \in W_0$, so the radical of $D|_{W_0}$ is $1$-dimensional. If $e > 1$, then $m' \equiv 0 \pmod q$, so the form is $b'(w_1 w'_1 - w_2 w'_2)$ on $W_0$, whose radical is the $1$-dimensional line $\{w_1 = w_2 = 0, w_3 + w_4 = 0\}$. In both cases $\dim_{\F_q}(G[q] \cap (G[q])^\perp) = 1$. Since $(G[q])^\perp = qG$, exactly one of the three cyclic summands of $G$ has exponent $\ge 2$; hence $G \cong \Z/q \oplus \Z/q \oplus \Z/q^{2e}$.
+
+(ii) Pick a generator $g$ of a summand $\Z/q^{2e}$. Its self-linking $\lk(g,g)$ must have exact order $q^{2e}$: otherwise $q^{2e-1} g \neq 0$ would pair trivially with both $g$ and $G[q]$, contradicting nonsingularity. Thus $G = \langle g \rangle \perp G_0$ with $G_0 \cong \Z/q \oplus \Z/q$. Suppose for contradiction that a metabolizer $A_q$ (of order $q^{1+e}$) were cyclic, generated by $a = c g + y$ ($y \in G_0$). Since $1+e \ge 2$, $cg$ has order $q^{1+e}$, so $v_q(c) = e-1$, giving $\lk(a,a) = \frac{u}{q^2} + \frac{v}{q} \pmod{\Z}$ with $q \nmid u$, which cannot vanish mod~$\Z$ (formalized in \texttt{Pretzel.linkingDenominator}). Hence $A_q$ requires at least two generators, i.e., $\dim_{\F_q} A_q[q] \ge 2$. Since $\lk$ is nonsingular and $A_q = A_q^\perp$, $x \mapsto \lk(x,\cdot)$ identifies $A_q[q] \xrightarrow{\sim} \mathrm{Hom}(G/A_q,\F_q) = W$, giving $\dim_{\F_q} W \ge 2$.
+
+(iii) Identify $\mathrm{Hom}(G,\F_q)$ with $V = \{(d_1,d_2,d_3,d_4) \in \F_q^4 : \sum d_k = 0\}$ via the four active jumps. Equality of the $+M$ and $-M$ midpoints defines a proper plane $H = \{h_+ = h_-\} \subset V$: choosing a single $M$-endpoint and a single $B$-endpoint with jumps $+1,-1$ shifts $h_+ - h_-$ by $\pm 1/2 \neq 0$ (as $q$ is odd).
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item \textbf{Case $W \subset H$:} Then $W = H$. The pure $M$-character ($d_{+M} = 1, d_{-M} = -1$, others $0$) always lies in $H$. If the $M$-chord crosses any chord, Proposition~\ref{prop:single-obs} applies directly. Otherwise, the $M$-chord does not cross the $B$-chord, so $+B$ and $-B$ lie on the same side of the $M$-chord, forcing the pure $B$-character to lie in $H$ as well; since the diagram is interlaced, the $B$-chord crosses the third chord, and Proposition~\ref{prop:single-obs} applies to the pure $B$-character.
+  \item \textbf{Case $W \not\subset H$:} Choose a $2$-dimensional subspace $U \subset W$ with $U \neq H$; its projectivization $\PP(U)$ is a line in $\PP(V) \cong \PP^2(\F_q)$ distinct from $\PP(H)$. We seek a point in $\PP(U) \setminus \PP(H)$ of even support size ($2$ or $4$). For $q = 3$, the only support-$3$ points in $\PP(V)$ are the four permutations of $[0:1:1:1]$, no three of which are collinear; thus $\PP(U)$ (4 points) contains at most $2$ support-$3$ points and at most $1$ point of $\PP(H)$, leaving at least one even-support point outside $H$. For $q \ge 5$, if $\PP(U)$ lies in no coordinate hyperplane $\{d_k = 0\}$, the four coordinate hyperplanes and $\PP(H)$ exclude at most $5 < q + 1 = |\PP(U)|$ points, leaving a support-$4$ point outside $H$; if $\PP(U)$ lies in $\{d_k = 0\}$, then $U = \{d_k = 0\} \cap V$ contains three distinct support-$2$ points, at most one in $\PP(H)$, leaving at least two support-$2$ witnesses outside $H$. In every case Proposition~\ref{prop:multi-obs} applies.
+\end{itemize}
+By Theorem~\ref{thm:hkl}, $K$ is not topologically slice.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Fix any odd $m \ge 7$ and permutation $(n_0,\dots,n_5)$ of $\{3,-3,5,-5,m,-m\}$. If the three chords are non-crossing on $\{0,\dots,5\}$, there exists an adjacent opposite pair $\{n_i, n_{i+1}\} = \{\pm A\}$ ($0 \le i \le 4$); performing the standard ribbon band move \cite[Proposition~2.1]{Lecuona15} splits off an unknot and deletes the pair, reducing inductively to the unknot $P(4)$, so $K$ is ribbon.
+
+Now assume at least two chords cross.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item If $3 \mid m$, then $m \ge 9 > \max(3,5)$; Theorem~\ref{thm:shared} with $q = B = 3$ and $M = m$ proves $K$ is not topologically slice (covering all $15 \mid m$).
+  \item If $3 \nmid m$ and the $3$-chord crosses another chord, Lemma~\ref{lem:plumbing}(iii) and Proposition~\ref{prop:single-obs} at $q = 3$ prove $K$ is not topologically slice.
+  \item If $3 \nmid m$ and the $3$-chord crosses no chord, then the $5$-chord and $m$-chord must cross. If $5 \nmid m$, Lemma~\ref{lem:plumbing}(iii) and Proposition~\ref{prop:single-obs} at $q = 5$ apply; if $5 \mid m$, then $m \ge 25 > 5$, and Theorem~\ref{thm:shared} with $q = B = 5$ and $M = m$ applies.
+\end{itemize}
+In every case $K$ is not topologically slice.
+\end{proof}
+
+\section{Classification of the 360 Mutants and General Scope}\label{sec:general}
+
+\begin{proof}[Proof of Corollary~\ref{cor:count}]
+For any odd $m \ge 7$, all seven rational tangles $1/n_0,\dots,1/n_5,1/4$ have reduced denominators $\ge 3$ and there are $7 \ge 4$ tangles, so every $K = P(n_0,\dots,n_5,4)$ is hyperbolic and hence prime \cite{Basilio}. By the Montesinos classification \cite[Chapter~11]{BonSieb}, since the seven fractions modulo~$1$ are pairwise distinct, the unoriented isotopy class is determined by the cyclic order up to reversal. Pinning the unique even parameter $4$ at the end leaves only reversal of $(n_0,\dots,n_5)$ (which has no fixed points), giving $6!/2 = 360$ distinct unoriented isotopy classes.
+
+A matching on $\{0,\dots,5\}$ is non-crossing precisely when it belongs to one of the $C_3 = 5$ Catalan matchings; assigning the three magnitudes $\{3,5,m\}$ ($3!$ ways) and choosing signs ($2^3$ ways), then dividing by $2$ for reversal, yields $5 \cdot 6 \cdot 8 / 2 = 120$ ribbon classes and $360 - 120 = 240$ non-slice classes. By Gabai's classification of fibered Type~2B pretzel knots \cite[Theorem~6.7]{Gabai} (see \cite[Theorem~2.1]{LecuonaWand}), $K$ fibers if and only if the auxiliary link $P(-2\sgn n_0,\dots,-2\sgn n_5,4)$ is of the form $\pm P(2,-2,2,-2,2,-2,4)$ (the exceptional $-4$ case requires an odd number of odd strands, which does not occur here), i.e., if and only if the signs of $n_0,\dots,n_5$ alternate. Fixing $(+,-,+,-,+,-)$ picks a unique representative of each reversal pair, giving $3! \cdot 3! = 36$ fibered classes. Every non-crossing matching on a $6$-cycle automatically pairs even and odd positions, so $C_3 \cdot 3! = 30$ fibered classes are ribbon and the remaining $6$ are non-slice—explicitly, the six permutations $(-a,b,-c,a,-b,c,4)$ of $\{a,b,c\} = \{3,5,m\}$, one of which is the reversal of $K_m = P(3,-5,m,-3,5,-m,4)$.
+\end{proof}
+
+\begin{remark}[General 7-strand Type~2B scope]
+Formulas \eqref{eq:closedN}--\eqref{eq:single}, Propositions~\ref{prop:single-obs}--\ref{prop:multi-obs}, and Theorem~\ref{thm:shared} apply verbatim to any $7$-strand paired pretzel knot $K = P(n_0,\dots,n_5,2c)$ with pairwise distinct odd lengths $\{a,b,M\}$ and $c \neq 0$:
+\begin{enumerate}[label=(\alph*),leftmargin=*,itemsep=2pt]
+  \item If some crossed chord of length $A$ possesses an odd prime divisor $q \nmid 2c$ not dividing the other two lengths, then $K$ is not topologically slice.
+  \item If the largest length $M$ shares an odd prime $q \nmid 2c$ with exactly one other length $B$, satisfying $v_q(B) = 1$ and $M > q$, then every interlaced ordering is not topologically slice.
+\end{enumerate}
+For instance, $P(7,-9,11,-7,9,-11,-6)$ is obstructed at $q=7$ (verified in {\small\texttt{test\_proof.py}}). Note that the $2$-component $4$-strand pretzel link results of \cite{AKPR} concern link $\chi$-sliceness via $3$-fold cover Donaldson obstructions and do not directly imply $7$-strand knot results.
+\end{remark}
+
+\section{Independent Three-Fold Cover Linking Form Analysis}\label{sec:triple}
+
+It is natural to ask whether the $3$-fold branched cover $B_3 = \Sigma_3(K_m)$ at $q=2$ (using Livingston's $q=2$ norm theorem \cite[Theorem~2.4]{Miller17}) also obstructs $K_m$. Setting the even parameter $4$ to $0$ splits the standard diagram into the connected sum $K(0) = \#_{i=0}^5 T(2,n_i)$. By the $1$-dimensional case of Proposition~\ref{prop:schur}, the untwisted Alexander polynomial of $K_m$ is
+\[
+  \Delta_{K_m}(t) = \prod_{A \in \{3,5,m\}} \left(\frac{1+t^A}{1+t}\right)^2,
+\]
+so $|H_1(B_3(K_m))| = |\Delta_{K_m}(e^{2\pi i/3})|^2 = 16$ whenever $3 \nmid m$ (and $256$ when $3 \mid m$).
+
+\begin{proposition}[Exact linking form on $H_1(\Sigma_3(K_m))$]\label{prop:triple}
+Let $\F_4 = \F_2[\omega]/(\omega^2+\omega+1)$, define $T(x) = (\tr(x), \tr(\omega x), \tr(\omega^2 x)) \in \F_2^3$ and the alternating nondegenerate deck-invariant form $B(x,y) = T(x)\cdot T(y) \in \F_2$.
+\begin{enumerate}[label=(\roman*),leftmargin=*,itemsep=2pt]
+  \item When $3 \nmid m$, $H_1(B_3(K_m)) \cong \F_4^2$ with dual jump coordinates $(a,b) \in \F_4^2$ on the resonant boxes $+3,-3$. Twice the linking form mod~$2$ is
+  \begin{equation}\label{eq:triple-lk}
+    (a,b)\cdot(a',b') = B(a,a') + B(b,b') + B(a+b, a'+b') = B(a,b') + B(b,a').
+  \end{equation}
+  Its deck-invariant metabolizers are the three lines $a=0$, $b=0$, and $a=b$ (while $b = \omega a$ and $b = \omega^2 a$ are non-isotropic). On each axis $a=0$ or $b=0$, the $3$-fold reduced twisted polynomial is the norm $(t+1)^2 \Phi_{10}(t)^2 ((1+t^m)/(1+t))^2$, so the $3$-fold cover alone leaves two metabolizers unobstructed.
+  \item When $3 \mid m$, $H_1(B_3(K_m)) \cong \F_4^4$ with four resonant-box coordinates $x \in \F_4^4$ and twice-linking form $\sum_{j=1}^4 B(x_j,y_j) + B(\sum_j x_j, \sum_j y_j)$, which admits exactly $27$ deck-invariant metabolizer planes.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+In $K(0) = \#_i T(2,n_i)$, only boxes with $3 \mid n_i$ contribute to $H_1(B_3(K(0)))$, each contributing a single $\F_4$ summand with unique nondegenerate symmetric deck-invariant twice-linking form $B$. Restoring the four half-twists of the even box is equivalent to performing $\pm 1/2$ surgery on the crossing circle encircling the two antiparallel strands of the zero box. Because the crossing circle has linking number $0$ with $K(0)$, it lifts to three disjoint circles in $B_3(K(0))$ with equal surgery slope $\pm 1/2$. If $Q_0$ is an integer surgery presentation of $B_3(K(0))$, adjoining the three lifts and their meridians yields the augmented plumbing matrix
+\[
+  \begin{pmatrix} Q_0 & V & 0 \\ V^T & D & I \\ 0 & I & \pm 2I \end{pmatrix}.
+\]
+Its mod-$2$ kernel consists of $(w, 0, -V^T w)$ with $Q_0 w \equiv 0 \pmod 2$. The three entries of $V^T w$ are the values of the character on the three lifts of the crossing-circle word $l_6 l_0^{-1}$, which equals $T(a+b)$ (resp.\ $T(\sum_j x_j)$) up to cyclic shift. Substituting $(w, 0, -V^T w)$ into the linking formula $\widetilde{w}^T Q \widetilde{w}' / 2 \pmod 2$ adds $(V^T w)\cdot(V^T w') = B(a+b, a'+b')$, proving \eqref{eq:triple-lk}. Setting $b = k a$ restricts \eqref{eq:triple-lk} proportionally to $k + \overline{k}$, so the three isotropic lines are $k \in \{0,1,\infty\}$, while $k \in \{\omega, \omega^2\}$ are non-isotropic. Enumerating RREF bases of $2$-dimensional $\F_4$-subspaces for $3 \mid m$ yields $27$ isotropic planes.
+\end{proof}
+
+\section{Deterministic Verification and Lean 4.36.0 Formalization}\label{sec:verify}
+
+All theoretical formulas and finite checks are independently verified by an exact characteristic-zero Python package (\texttt{src/pretzel/}, zero floating-point arithmetic) and five deterministic JSON certificates sealed by SHA-256 in \texttt{certificates/manifest.json}:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item \textbf{HKL benchmarks (\texttt{hkl.json}):} Full-diagram Wirtinger Fox cofactors lifted via Lucas--Lehmer certified Mersenne primes $r > 2 \cdot 4^{p(n-1)}$ ($r \equiv 1 \pmod q$) reproduce all four published $5$-strand polynomials of \cite[Section~8]{HKL10}: $223t^2-44t+223$ and $1063t^2-3166t+1063$ for $P(3,5,-3,-5,7)$, and $-8000t^2+12519t-8000$ and $5713t^2-8194t+5713$ for $P(3,7,9,11,15)$ ($p=3, q=7$, eigenvalues $2$ and $4$).
+  \item \textbf{Single-pair controls (\texttt{double.json}):} Across $36$ single-pair cases ($m \in \{3,5,7,9,11,13\}$, $q \in \{3,5\}$, four mutation orders) and $30$ shared-prime ribbon directions (including $K_3, K_5$ and $K_{15}^{\mathrm{rib}}, K'_{15}$), the full-diagram Fox minor agrees identically in $\Q(\zeta_q)[t]$ with both \eqref{eq:closedDelta} and \eqref{eq:single}; all $21 + 30$ ribbon instances carry explicit norm half-factors, while all $15$ non-ribbon instances carry certified exact Sturm root counts ($q=3$) or exact $\Q(\sqrt{5})$ trace sign-change pairs ($q=5$). For instance, on $K_7$ at $q=3$, the centered degree-$22$ polynomial $D(X) = t^{-11}\tD(t)$ ($X = t + t^{-1}$) satisfies $D(-2) = -4 < 0$ and $D(0) = 70 > 0$ (4 odd-multiplicity circle pairs).
+  \item \textbf{Shared-prime planes (\texttt{shared.json}):} Certifies Smith normal forms and complete projective-plane coverings for $(m,q) \in \{(9,3),(15,3),(15,5),(45,3),(75,5),(105,3),(225,3)\}$, with exact characteristic-zero sign witnesses for all distinct witness characters at $m=15,45,75$ (6 distinct witnesses covering all 13 planes for $m=45, q=3$; 11 distinct witnesses covering all 31 planes for $m=75, q=5$) and full-diagram Fox confirmation at $m=15$.
+  \item \textbf{Mutant census and $3$-fold audit (\texttt{mutants.json}, \texttt{triple.json}):} Enumerates all $360$ unoriented classes (Table~\ref{tab:360}) and verifies all $5$ $\F_4$-lines for $K_7, K_{11}$ plus the $3$ and $27$ metabolizer bases of Proposition~\ref{prop:triple}.
+\end{itemize}
+
+Moreover, {\small\texttt{lean/PretzelCore.lean}} and {\small\texttt{lean/Audit.lean}} form a standalone pure Lean~4.36.0 formalization (zero external dependencies) compiling $7/7$ jobs with {\small\texttt{-DwarningAsError=true}} and checking $59$ theorem declarations in {\small\texttt{namespace Pretzel}} using only standard constructive axioms ({\small\texttt{propext}} and {\small\texttt{Quot.sound}}, with zero {\small\texttt{sorry}}, {\small\texttt{admit}}, {\small\texttt{Classical.choice}}, or {\small\texttt{Lean.ofReduceBool}}). Formalized algebraic theorems include:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item star-plumbing active-leg coordinates ({\small\texttt{starCenter}}, {\small\texttt{starUnit}}, {\small\texttt{starCoordinates}}), cyclic lifting ({\small\texttt{cyclicLift}}), and denominator obstruction ({\small\texttt{linkingDenominator}});
+  \item braid iteration ({\small\texttt{braidProduct}}, {\small\texttt{braidSquared}}, {\small\texttt{boxPower}}), squaring ({\small\texttt{meridianSquare}}), and Fox factorization ({\small\texttt{geometricClosed}}, {\small\texttt{foxFactor}});
+  \item norm sign constancy ({\small\texttt{signObstruction}}), projection difference ({\small\texttt{residueDifference}}), single-pair update ({\small\texttt{singleUpdate}}), and pole survival ({\small\texttt{largestPole}}, {\small\texttt{centerVanishing}});
+  \item plane coverings over $\F_3, \F_5$ ({\small\texttt{Planes.allThree}}, {\small\texttt{Planes.allFive}}, {\small\texttt{Planes.planeWitness}}).
+\end{itemize}
+All $14$ tests in \texttt{tests/test\_proof.py} (including full certificate recomputation across all $240$ interlaced permutations at $(m,q) \in \{(9,3),(25,5),(15,3)\}$) pass deterministically in $27\,\mathrm{s}$ under single-threaded execution ($< 70\,\mathrm{MiB}$ RSS).
+
+\begin{thebibliography}{10}
+\bibitem{AKPR}
+P.~Aceto, M.~H.~Kim, J.~Park, and A.~Ray, \emph{Pretzel links, mutation, and the slice-ribbon conjecture}, Math.\ Res.\ Lett.\ \textbf{28} (2021), no.~4, 945--966, \href{https://arxiv.org/abs/1805.02885}{arXiv:1805.02885}.
+
+\bibitem{Basilio}
+M.~Basilio, \emph{Hyperbolicity of pretzel links}, New York J.\ Math.\ \textbf{29} (2023), 1063--1075.
+
+\bibitem{BonSieb}
+F.~Bonahon and L.~Siebenmann, \emph{Geometric splittings of knots, and Conway's algebraic knots}, preprint, Chapter~11.
+
+\bibitem{Bryant}
+K.~A.~Bryant, \emph{Slice implies mutant ribbon for odd, 5-stranded pretzel knots}, Algebr.\ Geom.\ Topol.\ \textbf{17} (2017), 3621--3664, \href{https://arxiv.org/abs/1511.07009}{arXiv:1511.07009}.
+
+\bibitem{Gabai}
+D.~Gabai, \emph{Detecting fibred links in $S^3$}, Comment.\ Math.\ Helv.\ \textbf{61} (1986), 519--555.
+
+\bibitem{GJ}
+J.~Greene and S.~Jabuka, \emph{The slice-ribbon conjecture for 3-stranded pretzel knots}, Amer.\ J.\ Math.\ \textbf{133} (2011), no.~3, 555--580, \href{https://arxiv.org/abs/0706.3398}{arXiv:0706.3398}.
+
+\bibitem{HKL10}
+C.~Herald, P.~Kirk, and C.~Livingston, \emph{Metabelian representations, twisted Alexander polynomials, knot slicing, and mutation}, Math.\ Z.\ \textbf{265} (2010), 925--949, \href{https://arxiv.org/abs/0804.1355}{arXiv:0804.1355}.
+
+\bibitem{KL99}
+P.~Kirk and C.~Livingston, \emph{Twisted Alexander invariants, Reidemeister torsion, and Casson--Gordon invariants}, Topology \textbf{38} (1999), no.~3, 635--661.
+
+\bibitem{Lecuona15}
+A.~G.~Lecuona, \emph{On the slice-ribbon conjecture for pretzel knots}, Algebr.\ Geom.\ Topol.\ \textbf{15} (2015), 2133--2173, \href{https://arxiv.org/abs/1309.0550}{arXiv:1309.0550}.
+
+\bibitem{LecuonaWand}
+A.~G.~Lecuona and A.~Wand, \emph{Fibered ribbon pretzels}, Bull.\ London Math.\ Soc.\ \textbf{58} (2026), no.~1, e70271, \href{https://arxiv.org/abs/2408.03644}{arXiv:2408.03644}.
+
+\bibitem{Miller17}
+A.~N.~Miller, \emph{Distinguishing mutant pretzel knots in concordance}, J.\ Knot Theory Ramifications \textbf{26} (2017), 1750016, \href{https://arxiv.org/abs/1502.05077}{arXiv:1502.05077}.
+\end{thebibliography}
+
+\end{document}

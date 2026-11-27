@@ -1,0 +1,6362 @@
+[
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -5,
+      -3,
+      3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      -3,
+      3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      -3,
+      5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      -3,
+      5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      -3,
+      7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      -3,
+      7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -5,
+      3,
+      -3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      3,
+      -3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      3,
+      5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      3,
+      5,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      3,
+      7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      3,
+      7,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -5,
+      5,
+      -3,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      5,
+      -3,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -5,
+      5,
+      3,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      5,
+      3,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -5,
+      5,
+      7,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -5,
+      5,
+      7,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      7,
+      -3,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      7,
+      -3,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      7,
+      3,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      7,
+      3,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      7,
+      5,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -5,
+      7,
+      5,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      -5,
+      3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      -5,
+      3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -3,
+      -5,
+      5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      -5,
+      5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      -5,
+      7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      -5,
+      7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -3,
+      3,
+      -5,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      3,
+      -5,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -3,
+      3,
+      5,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      3,
+      5,
+      7,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -3,
+      3,
+      7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -3,
+      3,
+      7,
+      5,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      -3,
+      5,
+      -5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      5,
+      -5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      5,
+      3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      5,
+      3,
+      7,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      5,
+      7,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      5,
+      7,
+      3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      7,
+      -5,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      7,
+      -5,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      7,
+      3,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      7,
+      3,
+      5,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      7,
+      5,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      -3,
+      7,
+      5,
+      3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      -5,
+      -3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      -5,
+      -3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      3,
+      -5,
+      5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      -5,
+      5,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": true,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      -5,
+      7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      -5,
+      7,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      3,
+      -3,
+      -5,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      -3,
+      -5,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      3,
+      -3,
+      5,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      -3,
+      5,
+      7,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      3,
+      -3,
+      7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      3,
+      -3,
+      7,
+      5,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      3,
+      5,
+      -5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      5,
+      -5,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      5,
+      -3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      5,
+      -3,
+      7,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      5,
+      7,
+      -5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      5,
+      7,
+      -3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      7,
+      -5,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      7,
+      -5,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      7,
+      -3,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      7,
+      -3,
+      5,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      7,
+      5,
+      -5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      3,
+      7,
+      5,
+      -3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      5,
+      -5,
+      -3,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      -5,
+      -3,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      5,
+      -5,
+      3,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      -5,
+      3,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      5,
+      -5,
+      7,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      5,
+      -5,
+      7,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      -3,
+      -5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      -3,
+      -5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      5,
+      -3,
+      3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      -3,
+      3,
+      7,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": true,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      -3,
+      7,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      -3,
+      7,
+      3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      3,
+      -5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      3,
+      -5,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      5,
+      3,
+      -3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      3,
+      -3,
+      7,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      3,
+      7,
+      -5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      3,
+      7,
+      -3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      7,
+      -5,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      7,
+      -5,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      7,
+      -3,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      7,
+      -3,
+      3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      7,
+      3,
+      -5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      5,
+      7,
+      3,
+      -3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      -5,
+      -3,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      7,
+      -5,
+      -3,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      -5,
+      3,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      7,
+      -5,
+      3,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      -5,
+      5,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      -5,
+      5,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      7,
+      -3,
+      -5,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      -3,
+      -5,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      -3,
+      3,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      -3,
+      3,
+      5,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      -3,
+      5,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      7,
+      -3,
+      5,
+      3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      7,
+      3,
+      -5,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      3,
+      -5,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      3,
+      -3,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      3,
+      -3,
+      5,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      3,
+      5,
+      -5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      7,
+      3,
+      5,
+      -3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      5,
+      -5,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      5,
+      -5,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      7,
+      5,
+      -3,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      5,
+      -3,
+      3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -7,
+      7,
+      5,
+      3,
+      -5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -7,
+      7,
+      5,
+      3,
+      -3,
+      -5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      -3,
+      3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -7,
+      -3,
+      3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      -3,
+      5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      -3,
+      5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      -3,
+      7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      -3,
+      7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      3,
+      -3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -7,
+      3,
+      -3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      3,
+      5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      3,
+      5,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      3,
+      7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      3,
+      7,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      5,
+      -3,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      5,
+      -3,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      5,
+      3,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      5,
+      3,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      5,
+      7,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      5,
+      7,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -7,
+      7,
+      -3,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      7,
+      -3,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -7,
+      7,
+      3,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -7,
+      7,
+      3,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -7,
+      7,
+      5,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -7,
+      7,
+      5,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      -7,
+      3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      -7,
+      3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      -7,
+      5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      -7,
+      5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -3,
+      -7,
+      7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      -7,
+      7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      3,
+      -7,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -3,
+      3,
+      -7,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -3,
+      3,
+      5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -3,
+      3,
+      7,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      5,
+      -7,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      5,
+      -7,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      5,
+      3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      5,
+      7,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      -3,
+      7,
+      -7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      7,
+      -7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      7,
+      3,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      -3,
+      7,
+      5,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      -7,
+      -3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      -7,
+      -3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": true,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      -7,
+      5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      -7,
+      5,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      3,
+      -7,
+      7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      -7,
+      7,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      -3,
+      -7,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      3,
+      -3,
+      -7,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      3,
+      -3,
+      5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      3,
+      -3,
+      7,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      5,
+      -7,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      5,
+      -7,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      5,
+      -3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      5,
+      7,
+      -7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      3,
+      7,
+      -7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      7,
+      -7,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      7,
+      -3,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      3,
+      7,
+      5,
+      -7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      -7,
+      -3,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      5,
+      -7,
+      -3,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      -7,
+      3,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      5,
+      -7,
+      3,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      -7,
+      7,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      -7,
+      7,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      5,
+      -3,
+      -7,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      -3,
+      -7,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      -3,
+      3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      -3,
+      7,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      5,
+      3,
+      -7,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      3,
+      -7,
+      7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      3,
+      -3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      3,
+      7,
+      -7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      7,
+      -7,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      5,
+      7,
+      -7,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      5,
+      7,
+      -3,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      5,
+      7,
+      3,
+      -7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      7,
+      -7,
+      -3,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      -7,
+      -3,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      7,
+      -7,
+      3,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      -7,
+      3,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      7,
+      -7,
+      5,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      7,
+      -7,
+      5,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      -3,
+      -7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      -3,
+      -7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -5,
+      7,
+      -3,
+      3,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": true,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      -3,
+      5,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      3,
+      -7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      3,
+      -7,
+      5,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -5,
+      7,
+      3,
+      -3,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      3,
+      5,
+      -7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      5,
+      -7,
+      -3,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      5,
+      -7,
+      3,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      5,
+      -3,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -5,
+      7,
+      5,
+      3,
+      -7,
+      -3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      -5,
+      3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      -5,
+      3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      -5,
+      5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -7,
+      -5,
+      5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      -5,
+      7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      -5,
+      7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      3,
+      -5,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      3,
+      -5,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      3,
+      5,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      3,
+      7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      5,
+      -5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -7,
+      5,
+      -5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      5,
+      3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      5,
+      7,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -7,
+      7,
+      -5,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -7,
+      7,
+      -5,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -7,
+      7,
+      3,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -7,
+      7,
+      5,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      -7,
+      3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      -7,
+      3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      -7,
+      5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      -7,
+      5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      -7,
+      7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -5,
+      -7,
+      7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      3,
+      -7,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      3,
+      -7,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      3,
+      5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      3,
+      7,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      5,
+      -7,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -5,
+      5,
+      -7,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -5,
+      5,
+      3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -5,
+      5,
+      7,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      7,
+      -7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      -5,
+      7,
+      -7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      7,
+      3,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      -5,
+      7,
+      5,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      3,
+      -7,
+      -5,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      3,
+      -7,
+      -5,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      3,
+      -7,
+      5,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      3,
+      -7,
+      7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      3,
+      -5,
+      -7,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      3,
+      -5,
+      -7,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      3,
+      -5,
+      5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      3,
+      -5,
+      7,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      3,
+      5,
+      -7,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      3,
+      5,
+      -5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      3,
+      7,
+      -7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      3,
+      7,
+      -5,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      5,
+      -7,
+      -5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      5,
+      -7,
+      -5,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": true,
+    "ribbon": false,
+    "word": [
+      -3,
+      5,
+      -7,
+      3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      5,
+      -7,
+      7,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      5,
+      -5,
+      -7,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      5,
+      -5,
+      -7,
+      7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      5,
+      -5,
+      3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      5,
+      -5,
+      7,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      5,
+      3,
+      -7,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      5,
+      3,
+      -5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      5,
+      7,
+      -7,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      5,
+      7,
+      -5,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      7,
+      -7,
+      -5,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      7,
+      -7,
+      -5,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      7,
+      -7,
+      3,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      7,
+      -7,
+      5,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      7,
+      -5,
+      -7,
+      3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      7,
+      -5,
+      -7,
+      5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": true,
+    "ribbon": false,
+    "word": [
+      -3,
+      7,
+      -5,
+      3,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": true,
+    "ribbon": true,
+    "word": [
+      -3,
+      7,
+      -5,
+      5,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      7,
+      3,
+      -7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      7,
+      3,
+      -5,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      -3,
+      7,
+      5,
+      -7,
+      -5,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      -3,
+      7,
+      5,
+      -5,
+      -7,
+      3
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      -5,
+      -3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      -5,
+      -3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      -5,
+      5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      -5,
+      7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      -3,
+      -5,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      -3,
+      -5,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      -3,
+      5,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      -3,
+      7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      5,
+      -5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      5,
+      -3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -7,
+      7,
+      -5,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -7,
+      7,
+      -3,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      -7,
+      -3,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      -7,
+      -3,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      -7,
+      5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      -7,
+      7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      -3,
+      -7,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      -3,
+      -7,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      -3,
+      5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      -3,
+      7,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      5,
+      -7,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -5,
+      5,
+      -3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      7,
+      -7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -5,
+      7,
+      -3,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -3,
+      -7,
+      -5,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -3,
+      -7,
+      -5,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -3,
+      -7,
+      5,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -3,
+      -7,
+      7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -3,
+      -5,
+      -7,
+      5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -3,
+      -5,
+      -7,
+      7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -3,
+      -5,
+      5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -3,
+      -5,
+      7,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -3,
+      5,
+      -7,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -3,
+      5,
+      -5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      -3,
+      7,
+      -7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      -3,
+      7,
+      -5,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      5,
+      -7,
+      -5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      5,
+      -7,
+      -3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      5,
+      -5,
+      -7,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      5,
+      -5,
+      -3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      5,
+      -3,
+      -7,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      5,
+      -3,
+      -5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      7,
+      -7,
+      -5,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      3,
+      7,
+      -7,
+      -3,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      7,
+      -5,
+      -7,
+      -3,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      7,
+      -5,
+      -3,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      7,
+      -3,
+      -7,
+      -5,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      3,
+      7,
+      -3,
+      -5,
+      -7,
+      5
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -7,
+      -5,
+      -3,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -7,
+      -5,
+      3,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -7,
+      -3,
+      -5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -7,
+      -3,
+      3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -7,
+      3,
+      -5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -7,
+      3,
+      -3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      5,
+      -5,
+      -7,
+      -3,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      5,
+      -5,
+      -7,
+      3,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -5,
+      -3,
+      -7,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      5,
+      -5,
+      -3,
+      3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -5,
+      3,
+      -7,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      5,
+      -5,
+      3,
+      -3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -3,
+      -7,
+      -5,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -3,
+      -7,
+      3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -3,
+      -5,
+      -7,
+      3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -3,
+      -5,
+      3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      -3,
+      3,
+      -7,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      5,
+      -3,
+      3,
+      -5,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      3,
+      -7,
+      -5,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      3,
+      -7,
+      -3,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      3,
+      -5,
+      -7,
+      -3,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      3,
+      -5,
+      -3,
+      -7,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [
+      [
+        5,
+        7
+      ]
+    ],
+    "fibered": false,
+    "ribbon": false,
+    "word": [
+      5,
+      3,
+      -3,
+      -7,
+      -5,
+      7
+    ]
+  },
+  {
+    "crossing_pairs": [],
+    "fibered": false,
+    "ribbon": true,
+    "word": [
+      5,
+      3,
+      -3,
+      -5,
+      -7,
+      7
+    ]
+  }
+]

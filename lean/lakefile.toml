@@ -1,0 +1,10 @@
+name = "PretzelProof"
+version = "1.0.0"
+moreLeanArgs = ["-j1", "-M3072", "-DwarningAsError=true"]
+defaultTargets = ["PretzelCore", "Audit"]
+
+[[lean_lib]]
+name = "PretzelCore"
+
+[[lean_lib]]
+name = "Audit"
